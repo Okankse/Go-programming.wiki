@@ -1,6 +1,6 @@
-Welcome to the first-go-programming wiki!
+# # ## ### Welcome to the first-go-programming wiki!
 # first-go-programming
-Let start to learn Goland
+# Let start to learn Goland
 
 -Download Goland
 
@@ -16,11 +16,11 @@ Let start to learn Goland
 
 -For compile
 
-1.Open cmd
+1.Open "cmd"
 
 2.>cd dekstop
 
 3. go run "yourfilename.go"
 
-You can use goland!!!
+# You can use goland!!!
 
